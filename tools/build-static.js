@@ -36,12 +36,18 @@ function main() {
     version: '1.0.0',
     name: 'Kurdish Subtitles',
     description: 'Kurdish (Badini / Sorani) subtitles for movies and series, translated by Mohamad.',
+    logo: `${base}/logo.png`,
+    background: `${base}/logo.png`,
     resources: ['subtitles'],
     types: ['movie', 'series'],
     idPrefixes: ['tt', 'kitsu:'],
     catalogs: [],
   };
   fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2));
+  // Bypass Jekyll processing on GitHub Pages (keeps every file, incl. colon-named JSON).
+  fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+  const logoSrc = path.join(ROOT, 'public', 'logo.png');
+  if (fs.existsSync(logoSrc)) fs.copyFileSync(logoSrc, path.join(OUT, 'logo.png'));
 
   const labelFor = (file) =>
     file.includes('.badini.') ? 'Kurdish - Badini' : file.includes('.sorani.') ? 'Kurdish - Sorani' : 'Kurdish';

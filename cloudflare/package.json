@@ -1,0 +1,1 @@
+{"description":"Kurdish Subtitles Stremio addon - Cloudflare Worker public host","devDependencies":{"wrangler":"^4.171.0"},"name":"kurdish-subtitles-worker","private":true,"scripts":{"build":"node ../tools/build-cloudflare.js","deploy":"node ../tools/build-cloudflare.js && wrangler deploy","dev":"wrangler dev --local"},"version":"1.0.0"}
