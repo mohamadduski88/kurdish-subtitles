@@ -16,6 +16,9 @@ app.use((req, res, next) => {
   next();
 });
 
+// Addon logo (used by the manifest and Stremio's addon catalog).
+app.use(express.static(path.join(__dirname, 'public')));
+
 // The .srt files themselves. The addon JSON points Stremio at these URLs.
 app.use(
   '/files',

@@ -1,7 +1,7 @@
 'use strict';
 
 const { addonBuilder } = require('stremio-addon-sdk');
-const { findSubtitles } = require('./lib/subtitles');
+const { findSubtitles, getBaseUrl } = require('./lib/subtitles');
 
 const manifest = {
   id: 'com.mohamad.kurdish.subtitles',
@@ -10,7 +10,8 @@ const manifest = {
   description:
     'Kurdish (Badini / Sorani) subtitles for movies and series. ' +
     'Subtitles translated by Mohamad — new episodes are added as they are translated.',
-  logo: 'https://raw.githubusercontent.com/Stremio/stremio-addon-sdk/master/docs/images/stremio-logo.png',
+  logo: `${getBaseUrl()}/logo.png`,
+  background: `${getBaseUrl()}/logo.png`,
   resources: ['subtitles'],
   types: ['movie', 'series'],
   idPrefixes: ['tt', 'kitsu:'],
