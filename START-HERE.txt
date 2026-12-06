@@ -1,0 +1,31 @@
+START HERE — Kurdish Subtitles for Stremio
+==========================================
+
+1. Unzip this folder somewhere easy, like your Home folder.
+
+2. On Zorin: right-click run-addon.sh -> Properties -> Permissions
+   -> tick "Allow executing file as program".
+   Then double-click run-addon.sh -> Run in Terminal.
+   (On Windows: double-click run-addon.bat instead.)
+
+   The first run installs the addon's parts. It takes about a minute.
+   After that, a window stays open. That window IS the addon running.
+   Leave it open while you watch.
+
+3. Open Stremio. Click the search bar at the very top.
+   Paste this and press Enter:
+
+       http://127.0.0.1:7000/manifest.json
+
+   Then click Install.
+
+4. Test it: search for "Big Buck Bunny" in Stremio, play it,
+   open the subtitles menu, choose "Kurdish - Badini".
+   Kurdish lines appear in the first seconds = it works.
+
+5. Now tell Muse the first series or movie you want in Kurdish.
+   Muse prepares the English subtitles for every season,
+   split into small parts for Gemini. You translate them,
+   send them back, and Muse puts them in the addon.
+
+Full guide: README.md in this folder.
